@@ -5,55 +5,141 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Docker Nginx Web Application</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #f1f5f9;
-            color: #1e293b;
+            background: #edf4ff;
+            color: #172554;
         }
+
         header {
-            background: #172554;
+            background: #08275c;
             color: white;
-            padding: 30px;
-            text-align: center;
+            padding: 35px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
         }
+
+        .logo {
+            font-size: 65px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 0 0 8px;
+        }
+
+        header p {
+            font-size: 20px;
+            margin: 0;
+            color: #dbeafe;
+        }
+
         .container {
-            max-width: 750px;
-            margin: 65px auto;
-            padding: 40px 25px;
+            max-width: 1000px;
+            margin: 45px auto;
+            padding: 45px 25px;
             background: white;
             text-align: center;
-            border-radius: 12px;
-            box-shadow: 0 5px 20px #00000012;
+            border-radius: 20px;
+            box-shadow: 0 5px 25px #00000015;
         }
-        h2 { color: #2563eb; }
+
+        h2 {
+            font-size: 38px;
+            color: #1554df;
+        }
+
+        .description {
+            font-size: 21px;
+            line-height: 1.5;
+        }
+
         .status {
-            color: #15803d;
+            display: inline-block;
+            background: #d1fae5;
+            color: #087b32;
+            padding: 15px 25px;
+            border-radius: 40px;
+            font-size: 19px;
             font-weight: bold;
+            margin: 15px 0;
         }
+
+        .details {
+            font-size: 18px;
+        }
+
         footer {
             text-align: center;
-            padding: 20px;
-            color: #64748b;
+            padding: 25px;
+            border-top: 1px solid #cbd5e1;
+            color: #334e7e;
+            font-size: 17px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            .container {
+                margin: 25px 15px;
+            }
+
+            h2 {
+                font-size: 28px;
+            }
         }
     </style>
 </head>
+
 <body>
-    <header>
+
+<header>
+    <div class="logo">🐳</div>
+
+    <div>
         <h1>Dockerized Web Application</h1>
         <p>Powered by Docker, Docker Compose and Nginx</p>
-    </header>
+    </div>
+</header>
 
-    <main class="container">
-        <h2>Welcome to My Application!</h2>
-        <p>This static web application is designed to run inside a Docker container.</p>
-        <p class="status">Docker Application Configuration Ready</p>
-        <p>Built using a custom Dockerfile and Nginx.</p>
-    </main>
+<main class="container">
 
-    <footer>
-        DevOps Engineering Project | Docker and Nginx
-    </footer>
+    <h2>Welcome to My Application!</h2>
+
+    <p class="description">
+        This is a static web application designed
+        to run inside a Docker container.
+    </p>
+
+    <div class="status">
+        ✓ Application Deployment Configuration Ready
+    </div>
+
+    <p class="details">
+        Built using a custom Dockerfile and Nginx.
+    </p>
+
+</main>
+
+<footer>
+    DevOps Engineering Project | Docker and Nginx
+</footer>
+
 </body>
 </html>
