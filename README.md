@@ -446,11 +446,7 @@ The application can then be accessed using:
 
 ### Application Preview
 
-![Application Preview](screenshots/application-preview.png)
-
-### Project Architecture
-
-![Project Architecture](screenshots/project-architecture.png)
+![Application Preview](application-preview.png)
 
 *Note: Illustrative visuals are used to explain the intended application design and architecture. Actual execution screenshots should be added after running and verifying the project.*
 
